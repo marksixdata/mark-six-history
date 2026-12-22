@@ -1,6 +1,6 @@
 # Macau & Hong Kong Mark Six Draw History
 
-Historical draw results for the Macau Mark Six (澳门六合彩) and Hong Kong Mark Six (香港六合彩), maintained by [六合会 (53538.cc)](https://53538.cc/).
+Historical draw results for the Macau Mark Six (澳门六合彩) and Hong Kong Mark Six (香港六合彩), maintained by [六合会 (liuhehui.cc)](https://liuhehui.cc/).
 
 ## Files
 - `macau-mark-six-history.csv` — Macau draws, one row per issue
@@ -15,7 +15,7 @@ Historical draw results for the Macau Mark Six (澳门六合彩) and Hong Kong M
 | special | Special number (1–49) |
 
 ## Source & updates
-Results are collected from official draw announcements and cross-checked against multiple public sources. Live results and per-issue analysis: https://53538.cc/
+Results are collected from official draw announcements and cross-checked against multiple public sources. Live results and per-issue analysis: https://liuhehui.cc/
 
 ## License
-CC BY 4.0 — attribution: 六合会 53538.cc (https://53538.cc/)
+CC BY 4.0 — attribution: 六合会 liuhehui.cc (https://liuhehui.cc/)
