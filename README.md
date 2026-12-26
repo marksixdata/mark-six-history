@@ -3,7 +3,7 @@
 Historical draw results for the Macau Mark Six (澳门六合彩) and Hong Kong Mark Six (香港六合彩), maintained by [六合会 (liuhehui.cc)](https://liuhehui.cc/).
 
 ## Coverage
-- Macau: 2474 draws, 2020-03-07 to 2026-12-25 (latest issue 2026359)
+- Macau: 2475 draws, 2020-03-07 to 2026-12-26 (latest issue 2026360)
 - Hong Kong: 820 draws, 2020-01-02 to 2026-12-24 (latest issue 2026136)
 
 ## Files
