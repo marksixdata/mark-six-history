@@ -19,7 +19,7 @@ Historical draw results for the Macau Mark Six (澳门六合彩) and Hong Kong M
 | special | Special number (1–49) |
 
 ## Source & updates
-Results are collected from official draw announcements and cross-checked against multiple public sources. This dataset is updated after each draw. Live results and per-issue analysis: https://liuhehui.cc/
+Results are collected from official draw announcements and cross-checked against multiple public sources. This dataset is updated after each draw. Live results: Macau https://liuhehui.cc/draw-mo , Hong Kong https://liuhehui.cc/draw-hk . History: https://liuhehui.cc/history-macau , https://liuhehui.cc/history-hongkong . Omission: https://liuhehui.cc/omission-macau , https://liuhehui.cc/omission-hongkong . Next draw: https://liuhehui.cc/draw-time/hongkong
 
 ## License
 CC BY 4.0 — attribution: 六合会 liuhehui.cc (https://liuhehui.cc/)
